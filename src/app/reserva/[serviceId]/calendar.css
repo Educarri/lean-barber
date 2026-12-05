@@ -1,0 +1,238 @@
+.calendar-container {
+  background: transparent;
+  max-width: 760px;
+}
+
+.calendar-header {
+  margin-bottom: 18px;
+}
+
+.calendar-title {
+  color: var(--text-main);
+  font-size: 2rem;
+  font-weight: 850;
+  line-height: 1.05;
+  margin: 8px 0 14px;
+}
+
+.service-summary {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  display: grid;
+  gap: 1px;
+  overflow: hidden;
+}
+
+.service-summary div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px;
+}
+
+.service-summary div + div {
+  border-top: 1px solid var(--border);
+}
+
+.service-summary span {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.service-summary strong {
+  color: var(--text-main);
+  font-size: 1rem;
+}
+
+.calendar-main {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 18px;
+}
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  color: var(--text-main);
+  display: block;
+  font-size: 1rem;
+  font-weight: 850;
+  margin-bottom: 12px;
+}
+
+.date-input {
+  appearance: none;
+  -webkit-appearance: none;
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-main);
+  font-size: 1rem;
+  min-height: 52px;
+  outline: none;
+  padding: 14px 15px;
+  width: 100%;
+}
+
+.date-input:focus {
+  border-color: var(--secondary);
+  box-shadow: 0 0 0 3px rgba(212, 168, 83, 0.2);
+}
+
+.date-chips {
+  display: grid;
+  gap: 10px;
+  grid-auto-columns: 78px;
+  grid-auto-flow: column;
+  margin: 0 -18px 6px;
+  overflow-x: auto;
+  padding: 2px 18px 8px;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+
+.date-chips::-webkit-scrollbar {
+  display: none;
+}
+
+.date-chip {
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-main);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  font-family: inherit;
+  gap: 2px;
+  min-height: 92px;
+  padding: 11px 8px;
+  scroll-snap-align: start;
+  text-align: center;
+  transition: transform 0.2s, background-color 0.2s, border-color 0.2s;
+}
+
+.date-chip.selected {
+  background-color: var(--secondary-soft);
+  border-color: var(--secondary);
+  color: var(--secondary);
+  transform: translateY(-1px);
+}
+
+.chip-day,
+.chip-month {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 850;
+  text-transform: uppercase;
+}
+
+.chip-date {
+  font-size: 1.55rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.time-group {
+  margin-top: 6px;
+}
+
+.time-slots {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.time-slot {
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-main);
+  cursor: pointer;
+  font-size: 0.96rem;
+  font-weight: 850;
+  min-height: 48px;
+  padding: 12px 0;
+  transition: transform 0.2s, background-color 0.2s, border-color 0.2s;
+}
+
+.time-slot.selected {
+  background-color: var(--surface-strong);
+  border-color: var(--surface-strong);
+  color: #121212;
+  transform: translateY(-1px);
+}
+
+.time-slot:not(.selected):active {
+  background-color: var(--border);
+}
+
+.confirmation-section {
+  border-top: 1px solid var(--border);
+  margin-top: 24px;
+  padding-top: 20px;
+}
+
+.mini-summary {
+  background: var(--primary-soft);
+  border: 1px solid rgba(212, 168, 83, 0.35);
+  border-radius: var(--radius-md);
+  display: grid;
+  gap: 4px;
+  margin-bottom: 18px;
+  padding: 14px;
+}
+
+.mini-summary span {
+  color: var(--primary-dark);
+  font-size: 0.76rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.mini-summary strong {
+  color: var(--text-main);
+  font-size: 1.02rem;
+}
+
+.help-text,
+.empty-text {
+  color: var(--text-muted);
+  display: block;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  margin-top: 8px;
+}
+
+.form-error {
+  background: rgba(239, 68, 68, 0.14);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  border-radius: var(--radius-md);
+  color: #FCA5A5;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin-bottom: 16px;
+  padding: 12px 14px;
+}
+
+@media (min-width: 640px) {
+  .service-summary {
+    grid-template-columns: 1.3fr 0.7fr;
+  }
+
+  .service-summary div + div {
+    border-left: 1px solid var(--border);
+    border-top: none;
+  }
+
+  .time-slots {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

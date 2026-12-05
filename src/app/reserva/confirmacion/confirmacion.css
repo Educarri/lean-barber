@@ -1,0 +1,91 @@
+.confirmacion-container {
+  align-items: center;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(212, 168, 83, 0.22), transparent 22rem),
+    var(--background);
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 22px 16px calc(30px + var(--safe-bottom));
+}
+
+.confirmacion-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  max-width: 420px;
+  padding: 30px 22px;
+  text-align: center;
+  width: 100%;
+}
+
+.icon-success {
+  align-items: center;
+  background: var(--secondary-soft);
+  border: 1px solid rgba(212, 168, 83, 0.32);
+  border-radius: 999px;
+  color: var(--secondary);
+  display: flex;
+  height: 72px;
+  justify-content: center;
+  margin: 0 auto 18px;
+  width: 72px;
+}
+
+.icon-success svg {
+  height: 34px;
+  width: 34px;
+}
+
+.confirmacion-title {
+  color: var(--text-main);
+  font-size: 2rem;
+  font-weight: 850;
+  line-height: 1.05;
+  margin: 8px 0 10px;
+}
+
+.confirmacion-subtitle {
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 22px;
+}
+
+.appointment-detail {
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  display: grid;
+  gap: 8px;
+  margin-bottom: 22px;
+  padding: 16px;
+  text-align: left;
+}
+
+.appointment-detail span {
+  color: var(--secondary);
+  font-size: 0.76rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.appointment-detail p {
+  color: var(--text-main);
+  font-size: 0.96rem;
+  line-height: 1.45;
+}
+
+.confirmacion-link {
+  color: var(--text-muted);
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 750;
+  margin-top: 14px;
+  min-height: 40px;
+  padding-top: 10px;
+  text-align: center;
+  text-decoration: none;
+}
